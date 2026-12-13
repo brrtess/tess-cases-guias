@@ -1,0 +1,289 @@
+﻿data_baixa;filial;tipo;parceiro;cnpj;documento;parcela;lote;historico;valor_liquido
+01/10/2026;;;;;;;;SALDO ANTERIOR;2.464.290,45
+01/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4076;1/1;;Pagamento de titulo;-2.622,93
+01/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;4086;1/1;;Pagamento de titulo;-25.272,66
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4103;1/1;;Pagamento de titulo;-8.429,52
+01/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;4306;1/1;;Pagamento de titulo;-19.627,92
+01/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;4367;1/1;;Pagamento de titulo;-28.675,41
+01/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4368;1/1;;Pagamento de titulo;-17.360,11
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4516;1/1;;Pagamento de titulo;-22.469,88
+01/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4567;1/1;;Pagamento de titulo;-27.993,48
+01/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4644;1/1;;Recebimento de duplicata;30.875,47
+01/10/2026;01;R;Supermercado Ponto Certo S.A.;28.754.622/0001-54;4776;1/1;;Recebimento de duplicata;24.970,36
+01/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4820;1/1;;Pagamento de titulo;-6.445,53
+01/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4828;1/1;;Pagamento de titulo;-2.385,84
+01/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4833;1/1;;Pagamento de titulo;-1.448,13
+01/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4841;1/1;;Pagamento de titulo;-7.787,12
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4873;1/1;;Pagamento de titulo;-8.798,35
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4879;1/1;;Pagamento de titulo;-521,48
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4880;1/1;;Pagamento de titulo;-753,18
+01/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4886;1/1;;Pagamento de titulo;-7.071,11
+01/10/2026;01;R;Joalheria Brilho Real S.A.;31.659.694/0001-14;5033;1/1;000763;Recebimento por cobranca;5.933,51
+01/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;5036;1/1;000763;Recebimento por cobranca;3.861,92
+01/10/2026;01;R;Escola Novo Saber Ltda;85.270.380/0001-48;5045;1/1;000763;Recebimento por cobranca;1.799,23
+01/10/2026;01;R;Atacadao do Vale Ltda;53.832.419/0001-78;5048;1/1;000763;Recebimento por cobranca;3.904,82
+01/10/2026;01;R;Moinho Santa Clara S.A.;81.462.826/0001-46;5049;1/1;000763;Recebimento por cobranca;3.400,31
+01/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;5127;1/1;;Debito automatico;-305,05
+01/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;5188;1/1;;Pagamento de titulo;-6.834,51
+01/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;5189;1/1;;Pagamento de titulo;-6.834,51
+02/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4137;1/1;;Pagamento de titulo;-27.418,85
+02/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;4210;1/1;;Pagamento de titulo;-25.348,91
+02/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4286;1/1;;Pagamento de titulo;-10.814,87
+02/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;4410;1/1;;Pagamento de titulo;-3.269,83
+02/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4619;1/1;;Pagamento de titulo;-13.269,17
+02/10/2026;01;R;Supermercado Ponto Certo S.A.;28.754.622/0001-54;4714;1/1;;Recebimento de duplicata;7.368,04
+02/10/2026;01;R;Rede Frutas do Sul S.A.;53.649.799/0001-35;4800;1/1;;Recebimento de duplicata;32.496,05
+02/10/2026;01;R;Transportes Boa Viagem S.A.;55.124.063/0001-37;4814;1/1;;Recebimento de duplicata;38.223,28
+02/10/2026;01;R;Padaria Trigo Dourado S.A.;87.298.334/0001-17;5174;1/1;;Recebimento de duplicata;4.898,57
+05/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4027;1/1;;Pagamento de titulo;-2.265,35
+05/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4149;1/1;;Pagamento de titulo;-27.169,04
+05/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4205;1/1;;Pagamento de titulo;-24.639,13
+05/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4427;1/1;;Pagamento de titulo;-15.663,79
+05/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4547;1/1;;Pagamento de titulo;-1.746,04
+05/10/2026;01;R;Farmacia Bem Estar Ltda;59.399.782/0001-60;4639;1/1;;Recebimento de duplicata;11.160,19
+05/10/2026;01;R;Padaria Trigo Dourado S.A.;87.298.334/0001-17;4722;1/1;;Recebimento de duplicata;8.922,63
+05/10/2026;01;R;Agropecuaria Lua Cheia Ltda;38.334.521/0001-31;4753;1/1;;Recebimento de duplicata;16.711,69
+05/10/2026;01;R;Farmacia Bem Estar Ltda;59.399.782/0001-60;4812;1/1;;Recebimento de duplicata;24.188,40
+05/10/2026;01;P;Vale Verde Insumos S.A.;56.518.420/0001-61;4893;1/1;;Pagamento de titulo;-5.991,42
+05/10/2026;01;P;Vale Verde Insumos S.A.;56.518.420/0001-61;4895;1/1;;Pagamento de titulo;-7.764,40
+05/10/2026;01;P;Vale Verde Insumos S.A.;56.518.420/0001-61;4897;1/1;;Pagamento de titulo;-1.373,47
+06/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4138;1/1;;Pagamento de titulo;-6.592,62
+06/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4528;1/1;;Pagamento de titulo;-25.726,14
+06/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4563;1/1;;Pagamento de titulo;-11.418,20
+06/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;4594;1/1;;Pagamento de titulo;-1.631,68
+06/10/2026;01;P;Vale Verde Insumos S.A.;56.518.420/0001-61;4623;1/1;;Pagamento de titulo;-28.195,26
+06/10/2026;01;R;Farmacia Bem Estar Ltda;59.399.782/0001-60;4648;1/1;;Recebimento de duplicata;21.027,56
+06/10/2026;01;R;Rede Frutas do Sul S.A.;53.649.799/0001-35;4651;1/1;;Recebimento de duplicata;30.287,06
+06/10/2026;01;R;Casa Sol Nascente Ltda;51.957.049/0001-57;4669;1/1;;Recebimento de duplicata;12.315,54
+06/10/2026;01;R;Cooperativa Campo Verde Ltda;94.859.437/0001-17;4695;1/1;;Recebimento de duplicata;2.465,70
+06/10/2026;01;R;Restaurante Sabor Caseiro Ltda;29.405.610/0001-82;4720;1/1;;Recebimento de duplicata;4.652,25
+06/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4850;1/1;;Pagamento de titulo;-7.426,31
+06/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4851;1/1;;Pagamento de titulo;-2.734,15
+06/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4857;1/1;;Pagamento de titulo;-647,03
+06/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4859;1/1;;Pagamento de titulo;-3.753,85
+06/10/2026;01;R;Casa Sol Nascente Ltda;51.957.049/0001-57;5010;1/1;000378;Recebimento por cobranca;5.264,18
+06/10/2026;01;R;Clinica Vida Plena Ltda;57.813.706/0001-21;5012;1/1;000378;Recebimento por cobranca;3.266,43
+06/10/2026;01;R;Escola Novo Saber Ltda;85.270.380/0001-48;5019;1/1;000378;Recebimento por cobranca;985,76
+06/10/2026;01;R;Transportes Boa Viagem S.A.;55.124.063/0001-37;5023;1/1;000378;Recebimento por cobranca;895,57
+06/10/2026;01;R;Cooperativa Campo Verde Ltda;94.859.437/0001-17;5031;1/1;000378;Recebimento por cobranca;4.382,72
+06/10/2026;01;R;Casa Sol Nascente Ltda;51.957.049/0001-57;5166;1/1;;Recebimento de duplicata;8.770,57
+06/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;5261;1/1;;Pagamento de titulo;-6.329,96
+07/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4013;1/1;;Pagamento de titulo;-24.940,27
+07/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;4221;1/1;;Pagamento de titulo;-16.932,98
+07/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4230;1/1;;Pagamento de titulo;-10.858,50
+07/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4270;1/1;;Pagamento de titulo;-17.539,22
+07/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4277;1/1;;Pagamento de titulo;-15.429,91
+07/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;4332;1/1;;Pagamento de titulo;-17.036,32
+07/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4387;1/1;;Pagamento de titulo;-14.215,60
+07/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4477;1/1;;Pagamento de titulo;-3.971,15
+07/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4490;1/1;;Pagamento de titulo;-25.824,48
+07/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4498;1/1;;Pagamento de titulo;-25.213,61
+07/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4562;1/1;;Pagamento de titulo;-6.888,98
+07/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4588;1/1;;Pagamento de titulo;-24.901,39
+07/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4624;1/1;;Pagamento de titulo;-23.681,57
+07/10/2026;01;R;Restaurante Sabor Caseiro Ltda;29.405.610/0001-82;4632;1/1;;Recebimento de duplicata;18.120,02
+07/10/2026;01;R;Rede Frutas do Sul S.A.;53.649.799/0001-35;4727;1/1;;Recebimento de duplicata;10.721,21
+07/10/2026;01;R;Mercado Boa Safra Ltda;64.988.418/0001-98;4766;1/1;;Recebimento de duplicata;4.599,37
+07/10/2026;01;R;Agropecuaria Lua Cheia Ltda;38.334.521/0001-31;4775;1/1;;Recebimento de duplicata;27.648,21
+07/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;5090;1/1;;Pagamento de titulo;-3.422,66
+07/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;5247;1/1;;Pagamento de titulo;-1.368,87
+08/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4053;1/1;;Pagamento de titulo;-4.661,72
+08/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4109;1/1;;Pagamento de titulo;-3.184,22
+08/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4246;1/1;;Pagamento de titulo;-5.365,69
+08/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4265;1/1;;Pagamento de titulo;-11.379,40
+08/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4393;1/1;;Pagamento de titulo;-9.821,39
+08/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;4556;1/1;;Pagamento de titulo;-21.226,70
+08/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4592;1/1;;Pagamento de titulo;-21.419,23
+08/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4904;1/1;;Pagamento de titulo;-8.526,14
+08/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4912;1/1;;Pagamento de titulo;-6.305,04
+08/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4918;1/1;;Pagamento de titulo;-5.775,39
+08/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;5094;1/1;;Pagamento de titulo;-10.811,78
+08/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;5225;1/1;;Pagamento de titulo;-1.797,42
+08/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;5226;1/1;;Pagamento de titulo;-1.797,42
+08/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;5255;1/1;;Pagamento de titulo;-3.541,00
+09/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4038;1/1;;Pagamento de titulo;-8.479,68
+09/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4143;1/1;;Pagamento de titulo;-26.446,05
+09/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4211;1/1;;Pagamento de titulo;-28.763,93
+09/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4263;1/1;;Pagamento de titulo;-22.288,76
+09/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;4294;1/1;;Pagamento de titulo;-29.864,49
+09/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4396;1/1;;Pagamento de titulo;-11.134,98
+09/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;4617;1/1;;Pagamento de titulo;-2.080,18
+09/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4676;1/1;;Recebimento de duplicata;39.667,62
+09/10/2026;01;R;Agropecuaria Lua Cheia Ltda;38.334.521/0001-31;4764;1/1;;Recebimento de duplicata;27.160,91
+09/10/2026;01;R;Atacadao do Vale Ltda;53.832.419/0001-78;4805;1/1;;Recebimento de duplicata;31.632,06
+09/10/2026;01;R;Construtora Pedra Viva Ltda;55.268.661/0001-75;4959;1/1;000949;Recebimento por cobranca;3.474,16
+09/10/2026;01;R;Farmacia Bem Estar Ltda;59.399.782/0001-60;4966;1/1;000949;Recebimento por cobranca;3.824,56
+09/10/2026;01;R;Cooperativa Campo Verde Ltda;94.859.437/0001-17;4972;1/1;000949;Recebimento por cobranca;3.898,61
+09/10/2026;01;R;Restaurante Sabor Caseiro Ltda;29.405.610/0001-82;4980;1/1;000949;Recebimento por cobranca;7.115,31
+09/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4987;1/1;000949;Recebimento por cobranca;1.872,59
+09/10/2026;01;R;Cooperativa Campo Verde Ltda;94.859.437/0001-17;5050;1/1;000243;Recebimento por cobranca;3.677,23
+09/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;5057;1/1;000243;Recebimento por cobranca;903,10
+09/10/2026;01;R;Supermercado Ponto Certo S.A.;28.754.622/0001-54;5063;1/1;000243;Recebimento por cobranca;2.930,22
+09/10/2026;01;R;Transportes Boa Viagem S.A.;55.124.063/0001-37;5066;1/1;000243;Recebimento por cobranca;7.145,62
+09/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;5074;1/1;000243;Recebimento por cobranca;6.876,65
+09/10/2026;01;R;;;5000;1/1;ADQ0073;Venda cartao;593,74
+09/10/2026;01;R;;;5001;1/1;ADQ0073;Venda cartao;855,42
+09/10/2026;01;R;;;5002;1/1;ADQ0073;Venda cartao;1.454,24
+09/10/2026;01;R;;;5003;1/1;ADQ0073;Venda cartao;438,76
+09/10/2026;01;R;;;5004;1/1;ADQ0073;Venda cartao;431,59
+09/10/2026;01;P;;;TAXA;1/1;ADQ0073;Taxa adquirente;-112,84
+09/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;5194;1/1;;Pagamento de titulo;-1.166,40
+09/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;5195;1/1;;Pagamento de titulo;-1.166,40
+09/10/2026;01;P;Kappa Eventos Ltda;96.744.763/0001-88;5245;1/1;;Pagamento de titulo;-5.259,52
+13/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4094;1/1;;Pagamento de titulo;-19.488,61
+13/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4172;1/1;;Pagamento de titulo;-19.588,36
+13/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4215;1/1;;Pagamento de titulo;-22.281,22
+13/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4259;1/1;;Pagamento de titulo;-5.758,50
+13/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;4304;1/1;;Pagamento de titulo;-26.680,06
+13/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;4453;1/1;;Pagamento de titulo;-18.404,10
+13/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4701;1/1;;Recebimento de duplicata;30.063,71
+13/10/2026;01;R;Padaria Trigo Dourado S.A.;87.298.334/0001-17;4818;1/1;;Recebimento de duplicata;5.067,51
+13/10/2026;01;R;;;5000;1/1;ADQ0020;Venda cartao;1.380,67
+13/10/2026;01;R;;;5001;1/1;ADQ0020;Venda cartao;1.336,83
+13/10/2026;01;R;;;5002;1/1;ADQ0020;Venda cartao;591,34
+13/10/2026;01;R;;;5003;1/1;ADQ0020;Venda cartao;388,79
+13/10/2026;01;R;;;5004;1/1;ADQ0020;Venda cartao;881,41
+13/10/2026;01;R;;;5005;1/1;ADQ0020;Venda cartao;989,16
+13/10/2026;01;P;;;TAXA;1/1;ADQ0020;Taxa adquirente;-166,49
+13/10/2026;01;R;;;5000;1/1;ADQ0074;Venda cartao;1.154,43
+13/10/2026;01;R;;;5001;1/1;ADQ0074;Venda cartao;691,92
+13/10/2026;01;R;;;5002;1/1;ADQ0074;Venda cartao;1.295,64
+13/10/2026;01;R;;;5003;1/1;ADQ0074;Venda cartao;775,47
+13/10/2026;01;P;;;TAXA;1/1;ADQ0074;Taxa adquirente;-117,13
+14/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4042;1/1;;Pagamento de titulo;-25.857,47
+14/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4060;1/1;;Pagamento de titulo;-4.639,49
+14/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4323;1/1;;Pagamento de titulo;-28.567,07
+14/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;4503;1/1;;Pagamento de titulo;-17.010,67
+14/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4531;1/1;;Pagamento de titulo;-9.888,79
+14/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4611;1/1;;Pagamento de titulo;-27.791,14
+14/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4778;1/1;;Recebimento de duplicata;5.861,59
+14/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;5087;1/1;;Pagamento de titulo;-3.529,59
+14/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;5118;1/1;;Debito automatico;-2.197,97
+15/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4068;1/1;;Pagamento de titulo;-7.316,72
+15/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4242;1/1;;Pagamento de titulo;-8.897,72
+15/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;5083;1/1;;Pagamento de titulo;-9.502,35
+15/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;5123;1/1;;Debito automatico;-574,21
+16/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4257;1/1;;Pagamento de titulo;-24.604,66
+16/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;4484;1/1;;Pagamento de titulo;-2.687,18
+16/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4524;1/1;;Pagamento de titulo;-29.479,31
+16/10/2026;01;R;Rede Frutas do Sul S.A.;53.649.799/0001-35;4693;1/1;;Recebimento de duplicata;33.805,06
+16/10/2026;01;R;;;5000;1/1;ADQ0052;Venda cartao;620,04
+16/10/2026;01;R;;;5001;1/1;ADQ0052;Venda cartao;1.346,71
+16/10/2026;01;R;;;5002;1/1;ADQ0052;Venda cartao;1.416,14
+16/10/2026;01;R;;;5003;1/1;ADQ0052;Venda cartao;587,48
+16/10/2026;01;R;;;5004;1/1;ADQ0052;Venda cartao;336,80
+16/10/2026;01;P;;;TAXA;1/1;ADQ0052;Taxa adquirente;-128,78
+16/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;5182;1/1;;Pagamento de titulo;-4.495,84
+16/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;5184;1/1;;Pagamento de titulo;-4.495,84
+19/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4054;1/1;;Pagamento de titulo;-14.716,57
+19/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4066;1/1;;Pagamento de titulo;-24.831,81
+19/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4253;1/1;;Pagamento de titulo;-1.538,58
+19/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4378;1/1;;Pagamento de titulo;-1.795,75
+19/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4431;1/1;;Pagamento de titulo;-13.742,35
+19/10/2026;01;R;Moinho Santa Clara S.A.;81.462.826/0001-46;4762;1/1;;Recebimento de duplicata;30.852,92
+19/10/2026;01;R;Supermercado Ponto Certo S.A.;28.754.622/0001-54;4773;1/1;;Recebimento de duplicata;17.275,53
+19/10/2026;01;R;Mercado Boa Safra Ltda;64.988.418/0001-98;4785;1/1;;Recebimento de duplicata;1.836,54
+19/10/2026;01;R;Mercado Boa Safra Ltda;64.988.418/0001-98;4817;1/1;;Recebimento de duplicata;13.324,07
+19/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;5115;1/1;;Pagamento de titulo;-17.409,85
+19/10/2026;01;P;Zeta Reformas S.A.;90.246.733/0001-08;5235;1/1;;Pagamento de titulo;-3.718,76
+20/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4165;1/1;;Pagamento de titulo;-22.000,72
+20/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;4384;1/1;;Pagamento de titulo;-16.855,59
+20/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4462;1/1;;Pagamento de titulo;-16.899,33
+20/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4509;1/1;;Pagamento de titulo;-6.989,95
+20/10/2026;01;P;Bela Vista Limpeza Ltda;87.087.325/0001-22;4581;1/1;;Pagamento de titulo;-3.808,09
+20/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4609;1/1;;Pagamento de titulo;-3.990,34
+20/10/2026;01;R;Moinho Santa Clara S.A.;81.462.826/0001-46;4704;1/1;;Recebimento de duplicata;24.057,86
+20/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;5203;1/1;;Pagamento de titulo;-3.887,69
+20/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;5205;1/1;;Pagamento de titulo;-3.887,69
+21/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4020;1/1;;Pagamento de titulo;-19.590,66
+21/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4047;1/1;;Pagamento de titulo;-5.659,74
+21/10/2026;01;P;Atlas Contabilidade S.A.;61.980.890/0001-74;4349;1/1;;Pagamento de titulo;-12.368,32
+21/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4404;1/1;;Pagamento de titulo;-10.014,61
+21/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;4418;1/1;;Pagamento de titulo;-27.562,63
+21/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4432;1/1;;Pagamento de titulo;-11.296,38
+21/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4441;1/1;;Pagamento de titulo;-22.805,04
+21/10/2026;01;R;Joalheria Brilho Real S.A.;31.659.694/0001-14;4718;1/1;;Recebimento de duplicata;12.042,04
+21/10/2026;01;R;Joalheria Brilho Real S.A.;31.659.694/0001-14;4742;1/1;;Recebimento de duplicata;14.302,38
+21/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4861;1/1;;Pagamento de titulo;-7.257,16
+21/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4864;1/1;;Pagamento de titulo;-813,97
+22/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4012;1/1;;Pagamento de titulo;-22.295,57
+22/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4114;1/1;;Pagamento de titulo;-24.584,80
+22/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4239;1/1;;Pagamento de titulo;-2.488,90
+22/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4310;1/1;;Pagamento de titulo;-13.498,42
+22/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4357;1/1;;Pagamento de titulo;-11.785,68
+22/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4533;1/1;;Pagamento de titulo;-12.301,30
+22/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;4542;1/1;;Pagamento de titulo;-8.243,91
+22/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;4662;1/1;;Recebimento de duplicata;3.825,93
+22/10/2026;01;R;Atacadao do Vale Ltda;53.832.419/0001-78;4763;1/1;;Recebimento de duplicata;6.553,06
+23/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;4122;1/1;;Pagamento de titulo;-15.319,09
+23/10/2026;01;P;Terra Forte Sementes Ltda;00.420.758/0001-32;4142;1/1;;Pagamento de titulo;-22.885,20
+23/10/2026;01;P;Pinheiro Moveis Ltda;05.480.845/0001-91;4146;1/1;;Pagamento de titulo;-10.476,42
+23/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;4186;1/1;;Pagamento de titulo;-24.617,84
+23/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4340;1/1;;Pagamento de titulo;-5.573,91
+23/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4371;1/1;;Pagamento de titulo;-23.224,46
+23/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4401;1/1;;Pagamento de titulo;-10.985,71
+23/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;4449;1/1;;Pagamento de titulo;-5.912,36
+23/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4473;1/1;;Pagamento de titulo;-17.509,29
+23/10/2026;01;R;Joalheria Brilho Real S.A.;31.659.694/0001-14;4685;1/1;;Recebimento de duplicata;34.965,61
+23/10/2026;01;R;Escola Novo Saber Ltda;85.270.380/0001-48;4747;1/1;;Recebimento de duplicata;770,73
+23/10/2026;01;R;Casa Sol Nascente Ltda;51.957.049/0001-57;4788;1/1;;Recebimento de duplicata;33.659,81
+23/10/2026;01;P;Arco Iris Graficas S.A.;15.503.030/0001-03;5107;1/1;;Pagamento de titulo;-4.823,62
+26/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;4176;1/1;;Pagamento de titulo;-24.020,21
+26/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;4193;1/1;;Pagamento de titulo;-13.444,81
+26/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4278;1/1;;Pagamento de titulo;-13.208,71
+26/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4535;1/1;;Pagamento de titulo;-21.523,06
+26/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4601;1/1;;Pagamento de titulo;-25.456,49
+26/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;4659;1/1;;Recebimento de duplicata;3.950,55
+26/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;4713;1/1;;Recebimento de duplicata;839,39
+26/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;4732;1/1;;Recebimento de duplicata;39.888,26
+26/10/2026;01;R;Escola Novo Saber Ltda;85.270.380/0001-48;4735;1/1;;Recebimento de duplicata;30.117,33
+26/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;4795;1/1;;Recebimento de duplicata;29.127,12
+27/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4083;1/1;;Pagamento de titulo;-17.268,10
+27/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4179;1/1;;Pagamento de titulo;-14.287,46
+27/10/2026;01;P;Ponte Alta Servicos Ltda;96.398.349/0001-93;4196;1/1;;Pagamento de titulo;-14.027,66
+27/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;4336;1/1;;Pagamento de titulo;-8.312,61
+27/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4573;1/1;;Pagamento de titulo;-22.441,93
+27/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;4679;1/1;;Recebimento de duplicata;24.179,55
+27/10/2026;01;R;Padaria Trigo Dourado S.A.;87.298.334/0001-17;4760;1/1;;Recebimento de duplicata;17.821,45
+27/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;4769;1/1;;Recebimento de duplicata;7.587,69
+27/10/2026;01;R;Restaurante Sabor Caseiro Ltda;29.405.610/0001-82;4922;1/1;000401;Recebimento por cobranca;1.153,03
+27/10/2026;01;R;Farmacia Bem Estar Ltda;59.399.782/0001-60;4923;1/1;000401;Recebimento por cobranca;5.049,46
+27/10/2026;01;R;Moinho Santa Clara S.A.;81.462.826/0001-46;4931;1/1;000401;Recebimento por cobranca;3.312,01
+27/10/2026;01;R;Transportes Boa Viagem S.A.;55.124.063/0001-37;4939;1/1;000401;Recebimento por cobranca;3.905,41
+27/10/2026;01;R;Cooperativa Campo Verde Ltda;94.859.437/0001-17;4948;1/1;000401;Recebimento por cobranca;7.950,70
+27/10/2026;01;R;Supermercado Ponto Certo S.A.;28.754.622/0001-54;4957;1/1;000401;Recebimento por cobranca;5.309,62
+27/10/2026;01;R;Hotel Lago Azul Ltda;18.283.742/0001-96;4958;1/1;000401;Recebimento por cobranca;6.844,10
+27/10/2026;01;R;Padaria Trigo Dourado S.A.;87.298.334/0001-17;4991;1/1;000536;Recebimento por cobranca;4.219,52
+27/10/2026;01;R;Oficina Roda Livre S.A.;96.347.809/0001-58;4994;1/1;000536;Recebimento por cobranca;1.599,20
+27/10/2026;01;R;Construtora Pedra Viva Ltda;55.268.661/0001-75;4997;1/1;000536;Recebimento por cobranca;7.761,49
+27/10/2026;01;R;Distribuidora Tres Rios Ltda;52.583.779/0001-83;5004;1/1;000536;Recebimento por cobranca;3.491,81
+27/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;5128;1/1;;Cheque emitido;-3.811,67
+27/10/2026;01;P;Estrela Manutencao Ltda;02.925.380/0001-27;5144;1/1;;Cheque emitido;-9.352,50
+27/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;5152;1/1;;Pagamento agendado;-6.845,45
+27/10/2026;01;P;Terra Forte Sementes Ltda;00.420.758/0001-32;5210;1/1;;Pagamento de titulo;-1.034,72
+27/10/2026;01;P;Terra Forte Sementes Ltda;00.420.758/0001-32;5217;1/1;;Pagamento de titulo;-1.034,72
+27/10/2026;01;P;Omega Pecas Ltda;63.784.031/0001-42;5241;1/1;;Pagamento de titulo;-3.638,26
+28/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;4019;1/1;;Pagamento de titulo;-18.210,29
+28/10/2026;01;P;Cerrado Transportes Ltda;20.400.101/0001-43;4031;1/1;;Pagamento de titulo;-5.984,13
+28/10/2026;01;P;Sul Quimica Industrial Ltda;78.000.487/0001-89;4128;1/1;;Pagamento de titulo;-26.027,07
+28/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4184;1/1;;Pagamento de titulo;-3.152,06
+28/10/2026;01;P;Terra Forte Sementes Ltda;00.420.758/0001-32;4470;1/1;;Pagamento de titulo;-15.196,39
+28/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;5135;1/1;;Pagamento agendado;-3.131,94
+28/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;5163;1/1;;Pagamento agendado;-1.683,59
+29/10/2026;01;P;Central Papelaria Ltda;33.906.804/0001-43;4006;1/1;;Pagamento de titulo;-27.600,83
+29/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;4296;1/1;;Pagamento de titulo;-21.234,34
+29/10/2026;01;P;Aco Brasil Siderurgia Ltda;04.313.972/0001-65;4318;1/1;;Pagamento de titulo;-10.206,41
+29/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;4360;1/1;;Pagamento de titulo;-17.492,76
+29/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;4440;1/1;;Pagamento de titulo;-17.048,22
+29/10/2026;01;R;Mercado Boa Safra Ltda;64.988.418/0001-98;4653;1/1;;Recebimento de duplicata;31.181,17
+29/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;5099;1/1;;Pagamento de titulo;-13.463,19
+29/10/2026;01;P;Delta Software Ltda;09.470.080/0001-90;5125;1/1;;Debito automatico;-1.191,80
+29/10/2026;01;P;Mares Combustiveis Ltda;47.971.790/0001-94;5136;1/1;;Cheque emitido;-9.443,66
+29/10/2026;01;P;Horizonte Telecom S.A.;00.381.353/0001-14;5142;1/1;;Pagamento agendado;-11.829,55
+30/10/2026;01;P;Rio Claro Logistica Ltda;43.668.482/0001-47;4157;1/1;;Pagamento de titulo;-11.517,93
+30/10/2026;01;P;Terra Forte Sementes Ltda;00.420.758/0001-32;4226;1/1;;Pagamento de titulo;-24.713,55
+30/10/2026;01;P;Montanha Seguros S.A.;57.287.080/0001-53;4439;1/1;;Pagamento de titulo;-21.939,25
+30/10/2026;01;P;Solar Equipamentos Ltda;99.082.089/0001-04;4461;1/1;;Pagamento de titulo;-26.378,72
+30/10/2026;01;R;Escola Novo Saber Ltda;85.270.380/0001-48;4645;1/1;;Recebimento de duplicata;36.332,79
+30/10/2026;01;P;Planalto Energia Ltda;31.994.936/0001-21;5155;1/1;;Cheque emitido;-10.113,08
+30/10/2026;01;P;Norte Embalagens Ltda;10.356.883/0001-15;5165;1/1;;Cheque emitido;-6.827,34
