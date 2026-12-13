@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe><infNFe Id="NFe42260931152480000130550010000212411844659151" versao="4.00">
+<ide><cUF>42</cUF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>21241</nNF><dhEmi>2026-09-22T10:15:00-03:00</dhEmi><finNFe>1</finNFe></ide>
+<emit><CNPJ>31152480000130</CNPJ><xNome>Litoral Instalacoes Ltda</xNome></emit>
+<dest><CNPJ>47190823000190</CNPJ><xNome>Comercial Exemplo Industria Ltda</xNome></dest>
+<det nItem="1"><prod><xProd>Calibracao e reparo corretiva</xProd><vProd>16923.80</vProd></prod></det>
+<total><ICMSTot><vNF>16923.80</vNF></ICMSTot></total>
+<cobr><fat><nFat>21241</nFat><vOrig>16923.80</vOrig></fat><dup><nDup>001</nDup><dVenc>2026-11-06</dVenc><vDup>16923.80</vDup></dup></cobr>
+<infAdic><infCpl></infCpl></infAdic>
+</infNFe></NFe></nfeProc>
